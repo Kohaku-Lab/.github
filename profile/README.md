@@ -1,152 +1,76 @@
-<div align="center">
+<p align="center">
+  <a href="https://kohaku-lab.org"><img src="https://raw.githubusercontent.com/Kohaku-Lab/.github/main/images/profile/kohaku-lab.png" width="112" height="112" alt="Mila, the amber dragon girl of Kohaku Lab"></a>
+</p>
 
-<img src="https://raw.githubusercontent.com/Kohaku-Lab/.github/main/images/icon-plan_transparent.png" alt="Kohaku" width="120">
+<h1 align="center">Kohaku Lab</h1>
 
-# Kohaku Lab
+<p align="center">A small lab, run like an open-source project.</p>
 
-### Virtual Open Source AI Research Lab
+<p align="center">
+  <a href="https://kohaku-lab.org">Website</a> ·
+  <a href="https://kohaku-lab.org/zh-tw/">中文</a> ·
+  <a href="https://discord.gg/xWYrkyvJ2s">Discord</a> ·
+  QQ 881970728
+</p>
 
-</div>
+We are a handful of people, and all of us have something else to do by day. Some are studying for a master's or a PhD, some are engineers or researchers in companies. So of course it is a virtual lab.
 
-<div align="center">
+We are all the same kind of person: we think somebody ought to make a thing, and end up making it ourselves. Ideas are talked through, whoever wants to build one builds it, and it is public when it is done.
 
-A collaborative virtual lab built by AI/ML enthusiasts from around the internet.<br>
-We publish research at top venues, build infrastructure we rely on daily, and share everything openly. **100% Open Access.**
+## What we made
 
-<br>
+<p align="center"><a href="https://github.com/Kohaku-Lab/KohakuTerrarium"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kohaku-Lab/.github/main/images/profile/terrarium-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/Kohaku-Lab/.github/main/images/profile/terrarium-en-light.webp" alt="KohakuTerrarium: one agent asks another to check its list, and hears that a task is missing">
+</picture></a></p>
 
-<a href="https://kohaku-lab.org"><img src="https://img.shields.io/badge/Website-kohaku--lab.org-798BF0?style=for-the-badge" alt="Website"></a>
-<a href="https://kohaku-lab.org/blog"><img src="https://img.shields.io/badge/Blog-Read_Posts-c4a882?style=for-the-badge" alt="Blog"></a>
-<a href="https://discord.gg/WTYhFEM7T5"><img src="https://img.shields.io/badge/Discord-Join_Us-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+**[KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium)** is a machine for building agents, so you stop rebuilding the machine every time you want a new one. [Try it](https://terrarium.kohaku-lab.org) · [ready-made creatures](https://github.com/Kohaku-Lab/kt-biome) · [packages by others](https://terrahub.kohaku-lab.org) · [make your own](https://github.com/Kohaku-Lab/kt-template)
 
-<br>
+<table>
+  <tr>
+    <td><b><a href="https://github.com/Kohaku-Lab/Karyo">Karyo</a></b></td>
+    <td>The agent loop under KohakuTerrarium, as a library for Python, TypeScript, Rust and C.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/KohakuBlueleaf/Komorebi">Komorebi</a></b></td>
+    <td>A programming model for chips made of many small cores: move the data, move the thread, or move the code.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Kohaku-Lab/Trinity">Trinity</a></b><br>ICLR&nbsp;2027</td>
+    <td>Chip floorplans from a generative model, with one differentiable physics for training, refining and scoring.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/KohakuBlueleaf/TTVidT">TT-VidT</a></b><br>NeurIPS&nbsp;2026</td>
+    <td>A video encoder made for motion: what things look like and how they move are handled apart.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/KohakuBlueleaf/KGen">TIPO</a></b><br>ICLR&nbsp;2026</td>
+    <td>Fills out a short prompt before the picture is made, so a text-to-image model shows more of what it can do.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/KohakuBlueleaf/LyCORIS">LyCORIS</a></b><br>ICLR&nbsp;2024</td>
+    <td>Fine-tuning methods beyond LoRA, in one library.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Kohaku-Lab/KohakuRAG">KohakuRAG</a></b></td>
+    <td>Retrieval that keeps the shape of a document. First place in WattBot 2025.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/KohakuBlueleaf/KohakuTPU">KohakuTPU</a></b></td>
+    <td>An AI accelerator on an FPGA, with everything it needs from RTL to runtime.</td>
+  </tr>
+</table>
 
-![GitHub Stars](https://img.shields.io/badge/GitHub_Stars-7K+-yellow?style=flat-square&logo=github)
-![HuggingFace Downloads](https://img.shields.io/badge/HF_Downloads-2M+-orange?style=flat-square)
-![License](https://img.shields.io/badge/Access-100%25_Open-brightgreen?style=flat-square)
+[Everything else, with pictures and papers →](https://kohaku-lab.org/#work)
 
-</div>
+Some projects live here, others on the account of whoever made them.
 
----
+## Who we are
 
-QQ: 881970728 | Discord1: https://discord.gg/tPBsKDyRR5 | Discord2: https://discord.gg/jHHbTaHV3a
+**Core team:** [KohakuBlueleaf](https://github.com/KohakuBlueleaf), [夜橘實況](https://github.com/treeleaves30760), [FishFishBag](https://github.com/HendricksJudy)
 
----
+**Members:** [SLAPaper](https://github.com/SLAPaper) (KT core dev), [WilliamQin7](https://github.com/WilliamQin7) (KT core dev), [王子銜](https://github.com/as6325400), [cybermeow](https://github.com/cyber-meow), [theblackcat](https://github.com/theblackcat102), [CMander](https://github.com/CMander02), WYFlynn
 
-## Who We Are
+## Once it is public, it is no longer only ours
 
-**Kohaku Lab** is a virtual-first research lab — no office, no corporate structure, just people who love building AI/ML tools and doing research together across time zones.
-
-We publish at top venues (LyCORIS at **ICLR 2024**, TIPO at **ICLR 2026**), build the infrastructure we need (an agent framework, model hosting, cluster management, experiment tracking), create databases and ML utilities, and even play with AI-powered board games. The philosophy is simple: **scratch your own itch**.
-
-Led by **[KohakuBlueLeaf](https://github.com/KohakuBlueleaf)** (Shih-Ying Yeh) and joined by contributors worldwide, we work across the full stack of AI — from neural network research and GPU/FPGA kernels to production infrastructure, agent systems, and databases.
-
----
-
-## Projects
-
-> Projects under the **[Kohaku-Lab](https://github.com/Kohaku-Lab)** org are the lab's collaborative work; the rest live on **[KohakuBlueleaf](https://github.com/KohakuBlueleaf)**, the founder's account.
-
-### Agent framework — the KohakuTerrarium ecosystem
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium)** | General-purpose agent framework + batteries-included app to build, run, and compose self-contained agents ("creatures") into multi-agent "terrariums" | `Python` `Vue 3` |
-| **[kt-biome](https://github.com/Kohaku-Lab/kt-biome)** | Official out-of-the-box creatures, terrariums, and plugin pack — the fastest way to actually use the framework | `Python` |
-| **[TerrariumMarket](https://github.com/Kohaku-Lab/TerrariumMarket)** | Package marketplace for sharing creatures / terrariums / plugins | `Vue` |
-| **[kt-template](https://github.com/Kohaku-Lab/kt-template)** | Starter template for building your own creatures, plugins, and packages | `Python` |
-
-### Research
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[LyCORIS](https://github.com/KohakuBlueleaf/LyCORIS)** | Lora beYond Conventional methods — comprehensive PEFT library for neural networks (ICLR 2024, 2.5k★) | `Python` `PyTorch` |
-| **[TIPO / KGen](https://github.com/KohakuBlueleaf/KGen)** | Text-to-Image with Text Presampling for Prompt Optimization (ICLR 2026) | `Python` `LLM` |
-| **[HDM](https://github.com/KohakuBlueleaf/HDM)** | Home-made Diffusion Model — training quality T2I models on consumer hardware | `Python` `Diffusion` |
-| **[HakuTPU](https://github.com/KohakuBlueleaf/HakuTPU)** | AI accelerator implementation on Xilinx FPGAs | `Verilog` |
-
-### AI / LLM systems & agents
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[KohakuRAG](https://github.com/Kohaku-Lab/KohakuRAG)** | Simple hierarchical RAG framework — tree-structured indexing over single-file SQLite storage | `Python` `SQLite` |
-| **[full-self-coding_HCI](https://github.com/Kohaku-Lab/full-self-coding_HCI)** | Experiment: no prompts, no instructions, no plans — 100–1000 AI agents coding in parallel | `TypeScript` |
-
-### Infrastructure & MLOps
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[KohakuHub](https://github.com/KohakuBlueleaf/KohakuHub)** | Self-hosted HuggingFace alternative — model hosting, versioning, S3 storage, org management | `Python` `FastAPI` `Vue 3` |
-| **[KohakuRiver](https://github.com/KohakuBlueleaf/KohakuRiver)** | Lightweight cluster manager — turns a small fleet into one powerful computer using Docker | `Python` |
-| **[KohakuBoard](https://github.com/KohakuBlueleaf/KohakuBoard)** | High-efficiency local/self-hosted ML experiment tracking & visualization | `Python` `Vue 3` |
-
-### Database
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[KohakuVault](https://github.com/KohakuBlueleaf/KohakuVault)** | Single-file key-value store on SQLite — storage backend for KohakuRAG and KohakuTerrarium sessions | `Rust` `Python` |
-
-### CV / ML utilities
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[PixelOE](https://github.com/KohakuBlueleaf/PixelOE)** | Detail-oriented pixelization via contrast-aware outline expansion | `Python` `CV` |
-| **[HakuBooru](https://github.com/KohakuBlueleaf/HakuBooru)** | Text-image dataset maker for anime-style images | `Python` |
-| **[IGS](https://github.com/KohakuBlueleaf/IGS)** | Image Gaussian Splatting | `Python` |
-| **[OptimFactory](https://github.com/KohakuBlueleaf/OptimFactory)** | Optimizer utils with frontier hyperparameter transfer rules | `Python` `PyTorch` |
-| **[SenseCraft](https://github.com/KohakuBlueleaf/SenseCraft)** | Unified perceptual feature loss framework | `Python` `PyTorch` |
-| **[AnySchedule](https://github.com/KohakuBlueleaf/AnySchedule)** | Hyperparameter schedule composer for PyTorch | `Python` |
-
-### Fun
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| **[KohakuBoardGame](https://github.com/KohakuBlueleaf/KohakuBoardGame)** | Board game engine with NNUE neural network evaluation and PVS search | `C++` `Python` |
-
----
-
-## Core Team
-
-| | Name | Role | Location |
-|---|------|------|----------|
-| | **[KohakuBlueLeaf](https://github.com/KohakuBlueleaf)** | Founder & Lead Developer | Taiwan |
-| | **[narugo1992](https://github.com/narugo1992)** | Core Member | |
-| | **[cybermeow](https://github.com/cybermeow)** | Researcher | Tokyo |
-| | **[theblackcat](https://github.com/theblackcat102)** | Developer | Taiwan |
-| | **[Tauska](https://github.com/Tauska)** | ML Engineer | Stockholm |
-
-[Full team &rarr;](https://kohaku-lab.org/members)
-
----
-
-## Our Values
-
-```
- Passion    — Build what excites you, work on what interests you
- Joy        — If it's not fun, take a break. Happiness first
- Evolution  — New tech for new projects. Let old projects be
- Openness   — Good tools should be accessible to everyone
-```
-
----
-
-## Get Involved
-
-We're always open to new collaborators. Whether you're a researcher, developer, student, or just passionate about AI — there's a place for you.
-
-- **Website:** [kohaku-lab.org](https://kohaku-lab.org)
-- **Discord:** [Join our server](https://discord.gg/WTYhFEM7T5)
-- **Contact:** [kohaku-lab.org/contact](https://kohaku-lab.org/contact)
-- **GitHub:** [github.com/Kohaku-Lab](https://github.com/Kohaku-Lab)
-
----
-
-<div align="center">
-
-<sub>Built with passion, not funding rounds</sub>
-
-<br><br>
-
-<a href="https://kohaku-lab.org">kohaku-lab.org</a> &middot; <a href="https://github.com/Kohaku-Lab">GitHub</a> &middot; <a href="https://discord.gg/WTYhFEM7T5">Discord</a>
-
-</div>
+If something here is close to what you need, use it, change it, or fork it and go your own way. Questions and ideas are welcome in the issues of each project, on [Discord](https://discord.gg/xWYrkyvJ2s), or in the QQ group 881970728.
